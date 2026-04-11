@@ -10,8 +10,8 @@ function _forceTop() {
   document.body && (document.body.scrollTop = 0);
   if (Date.now() - _scrollStart < 600) requestAnimationFrame(_forceTop);
 }
-document.addEventListener('DOMContentLoaded', function() { _scrollStart = Date.now(); _forceTop(); });
-window.addEventListener('pageshow', function() { _scrollStart = Date.now(); _forceTop(); });
+document.addEventListener('DOMContentLoaded', function() { if (!window.location.hash) { _scrollStart = Date.now(); _forceTop(); } });
+window.addEventListener('pageshow', function() { if (!window.location.hash) { _scrollStart = Date.now(); _forceTop(); } });
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -545,21 +545,21 @@ window.addEventListener('pageshow', function() { _scrollStart = Date.now(); _for
 <nav class="toc">
   <div class="toc-title">Table of Contents</div>
   <ol class="toc-list">
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s1')"><span class="toc-num">01</span> Welcome & Purpose</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s2')"><span class="toc-num">02</span> Our Brand Identity</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s3')"><span class="toc-num">03</span> Customer Service Standards</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s4')"><span class="toc-num">04</span> Personal Phone & Device Policy</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s5')"><span class="toc-num">05</span> Visual Merchandising Standards</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s6')"><span class="toc-num">06</span> Store Opening Procedures</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s7')"><span class="toc-num">07</span> Store Closing Procedures</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s8')"><span class="toc-num">08</span> Inventory & Pricing</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s9')"><span class="toc-num">09</span> Store Cleanliness & Maintenance</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s10')"><span class="toc-num">10</span> Safety & Emergency Procedures</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s11')"><span class="toc-num">11</span> Accountability & Performance Reviews</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s12')"><span class="toc-num">12</span> Discord: Proof-of-Work System</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s13')"><span class="toc-num">13</span> Progressive Discipline Policy</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s14')"><span class="toc-num">14</span> Employment Status & At-Will Policy</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToSection('s15')"><span class="toc-num">15</span> Employee Acknowledgment & Signature</a></li>
+    <li><a href="#s1"><span class="toc-num">01</span> Welcome & Purpose</a></li>
+    <li><a href="#s2"><span class="toc-num">02</span> Our Brand Identity</a></li>
+    <li><a href="#s3"><span class="toc-num">03</span> Customer Service Standards</a></li>
+    <li><a href="#s4"><span class="toc-num">04</span> Personal Phone & Device Policy</a></li>
+    <li><a href="#s5"><span class="toc-num">05</span> Visual Merchandising Standards</a></li>
+    <li><a href="#s6"><span class="toc-num">06</span> Store Opening Procedures</a></li>
+    <li><a href="#s7"><span class="toc-num">07</span> Store Closing Procedures</a></li>
+    <li><a href="#s8"><span class="toc-num">08</span> Inventory & Pricing</a></li>
+    <li><a href="#s9"><span class="toc-num">09</span> Store Cleanliness & Maintenance</a></li>
+    <li><a href="#s10"><span class="toc-num">10</span> Safety & Emergency Procedures</a></li>
+    <li><a href="#s11"><span class="toc-num">11</span> Accountability & Performance Reviews</a></li>
+    <li><a href="#s12"><span class="toc-num">12</span> Discord: Proof-of-Work System</a></li>
+    <li><a href="#s13"><span class="toc-num">13</span> Progressive Discipline Policy</a></li>
+    <li><a href="#s14"><span class="toc-num">14</span> Employment Status & At-Will Policy</a></li>
+    <li><a href="#s15"><span class="toc-num">15</span> Employee Acknowledgment & Signature</a></li>
   </ol>
 </nav>
 
