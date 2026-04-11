@@ -513,12 +513,16 @@
     line-height: 1.8;
   }
 </style>
-</head>
-<body><script>
-  // Force scroll to top on load - fixes iOS Safari scroll restore bug
+<script>
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-  window.addEventListener('load', function() { window.scrollTo(0, 0); });
-</script>
+  window.addEventListener('pageshow', function(e) {
+    setTimeout(function() { window.scrollTo(0, 0); }, 0);
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    window.scrollTo(0, 0);
+  });
+</script></head>
+<body>
 
 <!-- Progress bar -->
 <div class="progress-bar" id="progressBar"></div>
