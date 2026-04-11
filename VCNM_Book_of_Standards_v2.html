@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (window.location.hash) history.replaceState(null, '', window.location.pathname);
+var _scrollStart = Date.now();
+function _forceTop() {
+  window.scrollTo(0, 0);
+  document.documentElement.scrollTop = 0;
+  document.body && (document.body.scrollTop = 0);
+  if (Date.now() - _scrollStart < 600) requestAnimationFrame(_forceTop);
+}
+document.addEventListener('DOMContentLoaded', function() { _scrollStart = Date.now(); _forceTop(); });
+window.addEventListener('pageshow', function() { _scrollStart = Date.now(); _forceTop(); });
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Vintage Clothing Near Me - Book of Standards</title>
@@ -513,22 +525,7 @@
     line-height: 1.8;
   }
 </style>
-<script>
-  // Strip URL hash so iOS doesn't jump to an anchor on reload
-  if (window.location.hash) {
-    history.replaceState(null, null, window.location.pathname);
-  }
-  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-
-  function scrollToSection(id) {
-    var el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  }
-
-  window.addEventListener('load', function() {
-    window.scrollTo(0, 0);
-  });
-</script></head>
+</head>
 <body>
 
 <!-- Progress bar -->
