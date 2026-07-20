@@ -538,7 +538,7 @@ window.addEventListener('pageshow', function() { if (!window.location.hash) { _s
     Vintage Clothing Near Me
     <span>Book of Standards</span>
   </h1>
-  <p class="hero-meta">Version 1.0 - Effective April 2026</p>
+  <p class="hero-meta">Version 1.0 - Effective April 2026 - Last Updated July 20, 2026</p>
 </header>
 
 <!-- Table of Contents -->
@@ -972,6 +972,13 @@ window.addEventListener('pageshow', function() { if (!window.location.hash) { _s
       <strong>No photo = Task not done.</strong> If it is not documented in Discord, it did not happen. Failing to submit required photo proof is treated the same as failing to complete the task.
     </div>
 
+    <h3>Honesty Is More Important Than the Photo</h3>
+    <div class="callout callout-warning">
+      <strong>Never submit a photo just to create the appearance that work was completed.</strong> If a task was not completed, did not meet the required standard, or could not be photographed, report that honestly and immediately.
+    </div>
+    <p>Every proof-of-work submission must truthfully show the specific task completed during the current shift. Knowingly submitting a false, misleading, staged, recycled, unrelated, or otherwise inaccurate photo as proof of completed work is considered falsification of company records and serious dishonesty. This may result in immediate termination, even on a first occurrence, subject to applicable law.</p>
+    <p>An honest report that a task was not completed will be handled as a performance or operational issue based on the circumstances. Falsifying proof of work is a separate and more serious integrity violation.</p>
+
     <h3>How It Works</h3>
     <p>Our Discord server has channels corresponding to specific store processes. When you complete a task, post a clear photo in the matching channel as proof. This gives the owner real-time visibility into operations.</p>
 
@@ -1011,6 +1018,8 @@ window.addEventListener('pageshow', function() { if (!window.location.hash) { _s
           <tr><td>Missing 1 photo</td><td>Verbal reminder. Task considered incomplete.</td></tr>
           <tr><td>Missing 2-3 in a week</td><td>Written warning. Noted in employee file.</td></tr>
           <tr><td>Consistent failure</td><td>Failure to perform duties. Grounds for termination.</td></tr>
+          <tr><td>Task not completed or photo unavailable, reported honestly and promptly</td><td>Reviewed as a performance or operational issue based on the circumstances.</td></tr>
+          <tr><td>Knowingly false, misleading, staged, recycled, unrelated, or inaccurate proof of work</td><td>Serious dishonesty and falsification of company records; may result in immediate termination, including on the first occurrence.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1037,6 +1046,7 @@ window.addEventListener('pageshow', function() { if (!window.location.hash) { _s
     <h3>Offenses That May Result in Immediate Termination</h3>
     <ul>
       <li>Theft or dishonesty of any kind</li>
+      <li>Knowingly submitting false, misleading, staged, recycled, unrelated, or inaccurate proof of work, photos, records, or reports</li>
       <li>Being under the influence of drugs or alcohol during a shift</li>
       <li>Violent or threatening behavior toward customers or team members</li>
       <li>Harassment or discrimination of any kind</li>
@@ -1381,7 +1391,7 @@ btnSubmit.addEventListener('click', async () => {
     doc.setTextColor(138, 133, 120);
     doc.setFontSize(9);
     doc.text('Store Operations & Employee Accountability Guide', pageW / 2, 130, { align: 'center' });
-    doc.text('Version 1.0 - Effective April 2026', pageW / 2, 140, { align: 'center' });
+    doc.text('Version 1.0 - Effective April 2026 - Last Updated July 20, 2026', pageW / 2, 140, { align: 'center' });
     doc.text('CONFIDENTIAL - FOR INTERNAL USE ONLY', pageW / 2, 200, { align: 'center' });
 
     //  SIGNATURE PAGE 
